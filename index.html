@@ -1,11 +1,132 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Art Zone</title>
+
+<style>
+body{
+    font-family:Verdana, sans-serif;
+    margin:0;
+    background:#fcf4f7;
+}
+
+header{
+    background:#d63384;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header p{
+    color:#ffc107;
+}
+
+main{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:8px solid #d63384;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    color:#d63384;
+}
+
+.categoria{
+    color:#555;
+    font-style:italic;
+}
+
+.nota{
+    color:#ff9500;
+    font-size:20px;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
 </head>
+
 <body>
-    
+
+<header>
+    <h1>💅 Nail Art Zone</h1>
+    <p>Os estilos de unhas e tendências mais procurados do momento.</p>
+</header>
+
+<main>
+
+<div class="card">
+    <h2>✨ Unhas em Gel</h2>
+    <p class="categoria">Estilo: Alongamento / Durabilidade</p>
+    <p class="nota">★★★★★</p>
+    <p>Perfeitas para quem busca durabilidade e brilho intenso. Permitem diversos formatos como amendoada, stiletto e bailarina.</p>
+    <button>👍<span>0</span></button>
+    <button>👎<span>0</span></button>
+</div>
+
+<div class="card">
+    <h2>🌸 Francesinha Moderna</h2>
+    <p class="categoria">Estilo: Clássico Revisitado</p>
+    <p class="nota">★★★★★</p>
+    <p>Uma versão atualizada do clássico traço branco, agora com traços coloridos, sorrisos duplos ou efeitos metalizados.</p>
+    <button>👍<span>0</span></button>
+    <button>👎<span>0</span></button>
+</div>
+
+<div class="card">
+    <h2>💎 Unhas Decoradas com Pedrarias</h2>
+    <p class="categoria">Estilo: Glamour / Eventos</p>
+    <p class="nota">★★★★☆</p>
+    <p>Ideais para ocasiões especiais, utilizam strass, madrepérolas e pequenos cristais para criar um visual sofisticado.</p>
+    <button>👍<span>0</span></button>
+    <button>👎<span>0</span></button>
+</div>
+
+<div class="card">
+    <h2>🎨 Efeito Degradê (Baby Boomer)</h2>
+    <p class="categoria">Estilo: Delicado / Minimalista</p>
+    <p class="nota">★★★★☆</p>
+    <p>Combinação suave entre duas cores que se fundem perfeitamente, garantindo um visual elegante e natural.</p>
+    <button>👍<span>0</span></button>
+    <button>👎<span>0</span></button>
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 - Nail Art Zone | Beleza e estilo na ponta dos dedos</p>
+</footer>
+
 </body>
+<script>
+    // Seleciona todos os botões da página
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function(botao) {
+        botao.addEventListener("click", function() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+
+            // Converte o texto atual para número, soma +1 e atualiza o elemento
+            let valorAtual = parseInt(texto.textContent);
+            texto.textContent = valorAtual + 1;
+        });
+    });
+</script>
 </html>
